@@ -4,6 +4,8 @@
 #include <random>
 #include <queue>
 #include <utility>
+#include <clocale>
+#include <windows.h>
 using namespace std;
 
 struct Cell {
@@ -194,7 +196,7 @@ int main() {
     // ----------------------------
     // 5. Печать результата
     // ----------------------------
-    cout << "Сгенерированный лабиринт с кратчайшим путем (.):\n";
+    wcout << "Сгенерированный лабиринт с кратчайшим путем (.):\n";
     for (int i = 0; i < HH; ++i) {
         cout << grid[i] << '\n';
     }
